@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+    <!-- Mensaje en la parte superior -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/rounded_text_vaccines">
+
+        <TextView
+            android:id="@+id/messageTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Las vacunas contribuyen significativamente a la salud pública al reducir la propagación de enfermedades infecciosas."
+            android:textStyle="bold"
+            android:layout_marginStart="3dp"
+            android:layout_marginEnd="86dp"
+            android:textColor="#FFFFFF"
+            android:padding="16dp"/>
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/vaccinated"
+            android:layout_marginEnd="16dp"/>
+
+    </RelativeLayout>
+
+
+    <!-- Contenedor 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:elevation="8dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/rounded_corner_shadow">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/syringe"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingLeft="20dp"
+            android:textStyle="bold"
+            android:text="BCG"/>
+
+        <Button
+            android:id="@+id/leerMasBCG"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Leer más"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/round_btn"/>
+
+
+
+
+
+
+    </LinearLayout>
+
+    <!-- Contenedor 2 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="18dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:elevation="8dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/rounded_corner_shadow">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/syringe"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingLeft="20dp"
+            android:textStyle="bold"
+            android:text="Hepatitis B"/>
+
+        <Button
+            android:id="@+id/leerMasHepatitis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Leer más"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/round_btn"/>
+
+    </LinearLayout>
+
+
+
+
+
+
+    <!-- Contenedor 3 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="18dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:elevation="8dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/rounded_corner_shadow">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/syringe"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingLeft="20dp"
+            android:textStyle="bold"
+            android:text="Pentavalente"/>
+
+        <Button
+            android:id="@+id/leerMasPentavalente"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Leer más"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/round_btn"/>
+
+    </LinearLayout>
+
+
+
+
+
+
+    <!-- Contenedor 4 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="18dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:elevation="8dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/rounded_corner_shadow">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/syringe"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingLeft="20dp"
+            android:textStyle="bold"
+            android:text="Rotavirus"/>
+
+        <Button
+            android:id="@+id/leerMasRotavirus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Leer más"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/round_btn"/>
+
+    </LinearLayout>
+
+
+
+
+
+
+
+    <!-- Contenedor 5 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="18dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:elevation="8dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/rounded_corner_shadow">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/syringe"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingLeft="20dp"
+            android:textStyle="bold"
+            android:text="Neumococo"/>
+
+        <Button
+            android:id="@+id/leerMasNeumococo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Leer más"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/round_btn"/>
+
+    </LinearLayout>
+
+
+
+
+
+    <!-- Contenedor 6 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="18dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:elevation="8dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="60dp"
+        android:background="@drawable/rounded_corner_shadow">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/syringe"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingLeft="20dp"
+            android:textStyle="bold"
+            android:text="Influenza"/>
+
+        <Button
+            android:id="@+id/leerMasInfluenza"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Leer más"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/round_btn"/>
+
+    </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

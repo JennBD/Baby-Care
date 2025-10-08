@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="40dp"
+        android:orientation="vertical"
+        tools:context=".GrowthActivity">
+
+        <ImageView
+            android:id="@+id/babyImage"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="0dp"
+            android:src="@drawable/growthimg"/>
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Fecha de registro"
+            android:layout_marginTop="30dp"
+            android:textSize="20dp"/>
+
+        <TextView
+            android:id="@+id/activity_growth_fechaRegistro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2024-04-30"
+            android:layout_marginTop="8dp"
+            android:textSize="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Altura (cm)"
+            android:layout_marginTop="30dp"
+            android:textSize="20dp"/>
+
+        <TextView
+            android:id="@+id/activity_growth_altura"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="70 cm"
+            android:layout_marginTop="8dp"
+            android:textSize="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Perímetro cefálico (cm)"
+            android:layout_marginTop="30dp"
+            android:textSize="20dp"/>
+
+        <TextView
+            android:id="@+id/activity_growth_perimetroCefalico"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="44 cm"
+            android:layout_marginTop="8dp"
+            android:textSize="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Peso (kg)"
+            android:layout_marginTop="30dp"
+            android:textSize="20dp"/>
+
+        <TextView
+            android:id="@+id/activity_growth_peso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="8 kg"
+            android:layout_marginTop="8dp"
+            android:textSize="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Notas"
+            android:layout_marginTop="30dp"
+            android:textSize="20dp"/>
+
+        <TextView
+            android:id="@+id/activity_growth_notas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sin comentarios"
+            android:layout_marginTop="8dp"
+            android:textSize="20dp"/>
+
+        <Button
+            android:id="@+id/activity_growth_modificarPerfilBebe"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="18dp"
+            android:text="Modificar información"
+            android:background="@drawable/round_btn"
+            android:layout_marginTop="20dp"/>
+    </LinearLayout>
+</ScrollView>

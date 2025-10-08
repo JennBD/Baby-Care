@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/swipe_refresh_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="40dp"
+            android:orientation="vertical"
+            tools:context=".ProfileBabyActivity">
+
+            <ImageView
+                android:id="@+id/babyImage"
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:src="@drawable/babyimg" />
+
+            <TextView
+                android:id="@+id/profile_baby_nombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="22dp"
+                android:textColor="@color/black"
+                android:layout_below="@+id/babyImage"
+                android:textAlignment="center" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Apellidos"
+                android:layout_marginTop="30dp"
+                android:textSize="20dp" />
+
+            <TextView
+                android:id="@+id/profile_baby_apellido"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Fecha de nacimiento"
+                android:layout_marginTop="30dp"
+                android:textSize="20dp" />
+
+            <TextView
+                android:id="@+id/profile_baby_fecha_nacimiento"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Género"
+                android:layout_marginTop="30dp"
+                android:textSize="20dp" />
+
+            <TextView
+                android:id="@+id/profile_baby_genero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Grupo sanguíneo"
+                android:layout_marginTop="30dp"
+                android:textSize="20dp" />
+
+            <TextView
+                android:id="@+id/profile_baby_grupo_sanguineo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Alergias"
+                android:layout_marginTop="30dp"
+                android:textSize="20dp" />
+
+            <TextView
+                android:id="@+id/profile_baby_alergias"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Condiciones médicas"
+                android:layout_marginTop="30dp"
+                android:textSize="20dp" />
+
+            <TextView
+                android:id="@+id/profile_baby_condiciones_medicas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="20dp" />
+
+            <Button
+                android:id="@+id/profile_baby_modificar_perfil"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Modificar perfil del bebé"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:background="@drawable/round_btn"
+                android:layout_marginTop="20dp" />
+
+            <Button
+                android:id="@+id/register_baby"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Registrar bebé"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:background="@drawable/round_btn"
+                android:layout_marginTop="20dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

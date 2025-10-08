@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">BabyCare</string>
+    <string name="navigation_drawer_open">Open Navigation Drawer</string>
+    <string name="navigation_drawer_close">Close navigation Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="back"><![CDATA[<]]></string>
+    <string name="forward"><![CDATA[>]]></string>
+    <string-array name="tipo_usuario_array">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

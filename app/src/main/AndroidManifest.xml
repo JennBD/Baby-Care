@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BabyCare"
+        tools:targetApi="31">
+        <activity
+            android:name=".Vaccines.UpdateVaccineInfluenza2"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccineInfluenza1"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineInfluenza2"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineInfluenza1"
+            android:exported="false" />
+
+        <activity
+            android:name=".DetailVaccineInfluenza2"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccineInfluenza1"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccineNeumococo3"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccineNeumococo2"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccineNeumococo1"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineNeumococo3"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineNeumococo2"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineNeumococo1"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccineNeumococo3"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccineNeumococo2"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccineNeumococo1"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccineRotavirus3"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccineRotavirus2"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccineRotavirus1"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineRotavirus3"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineRotavirus2"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineRotavirus1"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccineRotavirus3"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccineRotavirus2"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccineRotavirus1"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccinePentavalente3"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccinePentavalente2"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccinePentavalente1"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccinePentavalente3"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccinePentavalente2"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccinePentavalente1"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccinePentavalente3"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccinePentavalente2"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccinePentavalente1"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccineHepatitis3"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccineHepatitis2"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccineHepatitis1"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineHepatitis3"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineHepatitis2"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineHepatitis1"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccineHepatitis3"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccineHepatitis2"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccineHepatitis1"
+            android:exported="false" />
+        <activity
+            android:name=".VaccineListInfluenza"
+            android:exported="false" />
+        <activity
+            android:name=".VaccineListNeumococo"
+            android:exported="false" />
+        <activity
+            android:name=".VaccineListRotavirus"
+            android:exported="false" />
+        <activity
+            android:name=".VaccineListPentavalente"
+            android:exported="false" />
+        <activity
+            android:name=".VaccineListActivityHepatitis"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.DetailVaccineHepatitis1"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterBabyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VideoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginCaregiverActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DetailVaccineBCG"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.UpdateVaccineBCG"
+            android:exported="false" />
+        <activity
+            android:name=".LactationEditActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LactationDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BreastfeedingListAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".BreastfeedingDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BreastfeedingActivityList"
+            android:exported="false" />
+        <activity
+            android:name=".GrowthListAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".GrowthActivityUpdate"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.RegisterVaccineBCG"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines.ReadMoreVaccineBCG"
+            android:exported="false" />
+        <activity
+            android:name=".UpdateBabyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BabyGetStruct"
+            android:exported="false" />
+        <activity
+            android:name=".GrowthActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterGrowthActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GrowthListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BaseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EventDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SoundListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditBabyProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VaccineListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BreastfeedingCalendarActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WeekViewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EventEditActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EventAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".Event"
+            android:exported="false" />
+        <activity
+            android:name=".CalendarViewHolder"
+            android:exported="false" />
+        <activity
+            android:name=".CalendarUtils"
+            android:exported="false" />
+        <activity
+            android:name=".UpdateBabyActivity"
+            android:exported="false"
+            tools:ignore="DuplicateActivity" />
+        <activity
+            android:name=".CalendarAdapter"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ProfileBabyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TemperatureActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterBreastfeedingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

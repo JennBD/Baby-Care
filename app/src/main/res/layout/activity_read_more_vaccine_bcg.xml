@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="40dp"
+        android:orientation="vertical"
+        tools:context=".Vaccines.ReadMoreVaccineBCG">
+
+
+        <ImageView
+            android:id="@+id/vaccineImage"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/vaccineinfo"/>
+
+        <TextView
+            android:id="@+id/titleVaccine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="22dp"
+            android:textColor="@color/black"
+            android:text="BCG"
+            android:layout_below="@+id/vaccineImage"
+            android:textAlignment="center"/>
+
+        <TextView
+            android:id="@+id/read_more_vaccine_bcg_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descripción de la vacuna"
+            android:layout_below="@+id/titleVaccine"
+            android:layout_marginTop="30dp"
+            android:textSize="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/vaccineDescription"
+            android:text="La vacuna de BCG es segura. La molestia más
+frecuente en el lugar donde se aplicó es la
+aparición de un nódulo dos a cuatro semanas;
+después se forma una úlcera que no requiere
+ningún tipo de tratamiento, sólo mantenerla
+limpia.
+Aparecerá una costra en la sexta a doceava
+semana después de la vacunación, que al final
+deja una cicatriz."
+            android:layout_marginTop="8dp"
+            android:textSize="20dp"/>
+
+        <Button
+            android:id="@+id/read_more_vaccine_bcg_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="18dp"
+            android:text="Ver vacuna"
+            android:background="@drawable/round_btn"
+            android:layout_marginTop="40dp"/>
+
+
+
+
+
+    </LinearLayout>
+</ScrollView>
